@@ -8,7 +8,7 @@ namespace back_end.Data
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options)
         {
         }
-
+        // test 
         public DbSet<User> Users { get; set; }
     }
 }
