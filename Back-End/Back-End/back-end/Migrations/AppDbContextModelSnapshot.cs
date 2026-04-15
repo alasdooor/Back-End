@@ -66,74 +66,122 @@ namespace back_end.Migrations
                         new
                         {
                             Id = 1,
-                            Category = "Доставка",
+                            Category = "Full Load",
                             CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Description = "Доставка груза в течение 24 часов по всей стране",
-                            ImageUrl = "https://placehold.co/400x400?text=Express",
+                            Description = "Flatbed / Oversized Containers",
+                            ImageUrl = "/images/real9.jpg",
                             IsActive = true,
-                            Name = "Экспресс-доставка",
-                            Price = 49.99m,
-                            Stock = 999
+                            Name = "Colorado Springs → Tampa",
+                            Price = 4100m,
+                            Stock = 1
                         },
                         new
                         {
                             Id = 2,
-                            Category = "Доставка",
+                            Category = "Full Load",
                             CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Description = "Доставка груза в течение 3-5 рабочих дней",
-                            ImageUrl = "https://placehold.co/400x400?text=Standard",
+                            Description = "Flatbed / HVAC Units",
+                            ImageUrl = "/images/real2.jpg",
                             IsActive = true,
-                            Name = "Стандартная доставка",
-                            Price = 19.99m,
-                            Stock = 999
+                            Name = "Madera → Fort Collins",
+                            Price = 5120m,
+                            Stock = 1
                         },
                         new
                         {
                             Id = 3,
-                            Category = "Грузоперевозки",
+                            Category = "Full Load",
                             CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Description = "Перевозка крупногабаритных и тяжёлых грузов",
-                            ImageUrl = "https://placehold.co/400x400?text=Heavy",
+                            Description = "Flatbed / Steel Beams",
+                            ImageUrl = "/images/real3.jpg",
                             IsActive = true,
-                            Name = "Доставка негабарита",
-                            Price = 199.99m,
-                            Stock = 50
+                            Name = "Deer Park → Jackson",
+                            Price = 2100m,
+                            Stock = 1
                         },
                         new
                         {
                             Id = 4,
-                            Category = "Международная",
+                            Category = "Partial",
                             CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Description = "Доставка грузов в 48 штатов США",
-                            ImageUrl = "https://placehold.co/400x400?text=International",
+                            Description = "Stepdeck / Heavy Machinery",
+                            ImageUrl = "/images/real4.jpg",
                             IsActive = true,
-                            Name = "Международная доставка",
-                            Price = 299.99m,
-                            Stock = 100
+                            Name = "Salt Lake City → Houston",
+                            Price = 5500m,
+                            Stock = 1
                         },
                         new
                         {
                             Id = 5,
-                            Category = "Спецперевозка",
+                            Category = "Full Load",
                             CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Description = "Бережная перевозка хрупких и ценных грузов",
-                            ImageUrl = "https://placehold.co/400x400?text=Fragile",
+                            Description = "Flatbed / Equipment",
+                            ImageUrl = "/images/real5.jpg",
                             IsActive = true,
-                            Name = "Хрупкий груз",
-                            Price = 79.99m,
-                            Stock = 30
+                            Name = "Key Largo → Lake Ozark",
+                            Price = 4000m,
+                            Stock = 1
                         },
                         new
                         {
                             Id = 6,
-                            Category = "Доставка",
+                            Category = "Military Load",
                             CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Description = "Доставка груза с ночным временным слотом",
-                            ImageUrl = "https://placehold.co/400x400?text=Night",
-                            IsActive = false,
-                            Name = "Ночная доставка",
-                            Price = 89.99m,
-                            Stock = 20
+                            Description = "Military / Multi-Stop",
+                            ImageUrl = "/images/real6.jpg",
+                            IsActive = true,
+                            Name = "Anniston → Apache Junction",
+                            Price = 19499m,
+                            Stock = 1
+                        },
+                        new
+                        {
+                            Id = 7,
+                            Category = "Full Load",
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Flatbed / Heavy Equipment",
+                            ImageUrl = "/images/real7.jpg",
+                            IsActive = true,
+                            Name = "Connellsville → Snyder",
+                            Price = 3100m,
+                            Stock = 1
+                        },
+                        new
+                        {
+                            Id = 8,
+                            Category = "Partial",
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Flatbed / Construction Equipment",
+                            ImageUrl = "/images/real8.jpg",
+                            IsActive = true,
+                            Name = "Las Vegas → Carnesville",
+                            Price = 6350m,
+                            Stock = 1
+                        },
+                        new
+                        {
+                            Id = 9,
+                            Category = "Full Load",
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Flatbed / Multi-Stop Steel",
+                            ImageUrl = "/images/real1.jpg",
+                            IsActive = true,
+                            Name = "Houston → Jackson",
+                            Price = 14900m,
+                            Stock = 1
+                        },
+                        new
+                        {
+                            Id = 10,
+                            Category = "Full Load",
+                            CreatedAt = new DateTime(2026, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Description = "Flatbed / Heavy Equipment",
+                            ImageUrl = "/images/real10.jpg",
+                            IsActive = true,
+                            Name = "Phoenix → Memphis",
+                            Price = 6800m,
+                            Stock = 1
                         });
                 });
 
